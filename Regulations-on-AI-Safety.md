@@ -1,0 +1,1 @@
+Here is a collection of AI Safety related papers and governmental developments. 
