@@ -1,1 +1,1 @@
-What is a footer
+image source : https://www.techtarget.com/searchenterpriseai/definition/adversarial-machine-learning
