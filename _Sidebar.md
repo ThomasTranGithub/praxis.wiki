@@ -33,3 +33,5 @@ Literature Review
 
 ➙ Paper: [“Neural Machine Translation by Jointly Learning to Align and Translate”](https://arxiv.org/abs/1409.0473)
 
+Red-Teaming for Generative AI:
+Silver Bullet or Security Theater?
